@@ -1,0 +1,17 @@
+# Local credentials — never commit
+.env
+
+# Runner output
+results.json
+*.results.json
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Python / virtualenv (in case anyone runs Python alongside)
+__pycache__/
+*.pyc
+.venv/
+venv/
